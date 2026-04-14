@@ -1,0 +1,103 @@
+.core-values-section {
+  position: relative;
+  padding: 7rem 0;
+  background: var(--gray-900);
+  overflow: hidden;
+}
+
+.core-values-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 80px;
+  background: linear-gradient(to bottom, var(--white), transparent);
+  pointer-events: none;
+  z-index: 5;
+}
+
+.values-header {
+  margin-bottom: 3.5rem;
+}
+
+.section-label-light {
+  display: inline-block;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.4);
+  margin-bottom: 1rem;
+}
+
+.values-heading {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: clamp(2rem, 4.5vw, 3rem);
+  color: var(--white);
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.value-card-wrap {
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.value-card {
+  padding: 2.5rem;
+  background: rgba(255, 255, 255, 0.02);
+  transition: background 0.3s ease;
+}
+
+.value-card:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.value-number {
+  display: block;
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: 3rem;
+  color: rgba(59, 130, 246, 0.2);
+  line-height: 1;
+  margin-bottom: 1.25rem;
+}
+
+.value-title {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--white);
+  margin-bottom: 0.75rem;
+  letter-spacing: -0.01em;
+}
+
+.value-desc {
+  color: rgba(255, 255, 255, 0.45);
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  max-width: 380px;
+}
+
+@media (max-width: 768px) {
+  .core-values-section {
+    padding: 5rem 0;
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .value-card {
+    padding: 2rem 1.5rem;
+  }
+}

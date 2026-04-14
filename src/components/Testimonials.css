@@ -1,0 +1,123 @@
+.testimonials-section {
+  position: relative;
+  padding: 7rem 0;
+  background: var(--gray-900);
+}
+
+.testimonials-content {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.testimonials-heading {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: clamp(2rem, 4.5vw, 3rem);
+  color: var(--white);
+  margin-bottom: 3rem;
+  letter-spacing: -0.025em;
+}
+
+.testimonial-display {
+  position: relative;
+  margin-bottom: 3rem;
+}
+
+.testimonial-quote-mark {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: 8rem;
+  line-height: 1;
+  color: rgba(59, 130, 246, 0.15);
+  margin-bottom: -2rem;
+  user-select: none;
+}
+
+.testimonial-text-wrap {
+  position: relative;
+  min-height: 140px;
+}
+
+.testimonial-large-text {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: clamp(1.25rem, 3vw, 1.75rem);
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+  transition: all 0.5s ease;
+}
+
+.testimonial-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.testimonial-author-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.testimonial-author-avatar {
+  width: 48px;
+  height: 48px;
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.2), rgba(139, 92, 246, 0.2));
+  border: 1px solid rgba(59, 130, 246, 0.15);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 1rem;
+}
+
+.testimonial-author-name {
+  display: block;
+  font-weight: 600;
+  color: var(--white);
+  font-size: 0.9375rem;
+}
+
+.testimonial-author-role {
+  display: block;
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 0.8125rem;
+}
+
+.testimonial-nav {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.testimonial-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.15);
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 0;
+}
+
+.testimonial-dot.active {
+  background: var(--primary);
+  width: 24px;
+  border-radius: 4px;
+}
+
+@media (max-width: 768px) {
+  .testimonials-section {
+    padding: 5rem 0;
+  }
+
+  .testimonial-quote-mark {
+    font-size: 5rem;
+  }
+
+  .testimonial-footer {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+}
